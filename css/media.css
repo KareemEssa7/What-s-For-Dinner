@@ -1,0 +1,74 @@
+@media (min-width: 992px) {
+  .navbar-expand-lg .navbar-collapse {
+    justify-content: flex-end;
+    border: 0;
+    gap: 1rem;
+  }
+  nav .navbar-collapse ul {
+    align-items: center;
+  }
+  nav .navbar-collapse ul img {
+    width: 40px;
+    height: 40px;
+  }
+  nav .navbar-collapse ul li span {
+    display: none;
+  }
+  nav .navbar-collapse ul li i {
+    font-size: 20px;
+  }
+  nav .logo h2 {
+    font-size: 24px;
+  }
+  nav .logo span {
+    font-size: 14px;
+  }
+  main .meal-card {
+    height: 750px;
+  }
+  main .img-content {
+    height: 100%;
+  }
+}
+@media screen and (min-width: 768px) {
+  main .img-content .rate {
+    font-size: 16px;
+  }
+  main .img-content .rate span {
+    font-size: 14px;
+  }
+  main .img-content .info i {
+    font-size: 24px;
+  }
+  main .img-content .info span {
+    font-size: 14px;
+  }
+  main .img-content .info p {
+    font-size: 16px;
+  }
+  main .info-content .heading h1 {
+    font-size: 36px;
+  }
+  main .info-content .heading {
+    font-size: 18px;
+  }
+  main .info-content .warning h6 {
+    font-size: 16px;
+  }
+  main .info-content .warning p {
+    font-size: 14px;
+  }
+  main .info-content .nav-pills .nav-link {
+    font-size: 16px;
+  }
+  main .info-content #pills-nutrition .content .inner div span {
+    font-size: 16px;
+  }
+  main .info-content #pills-nutrition .content .inner > span {
+    font-size: 20px;
+  }
+  main .info-content .recipe-btn button {
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+}

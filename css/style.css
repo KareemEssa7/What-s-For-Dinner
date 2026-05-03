@@ -1,0 +1,297 @@
+/* ---------- Global Styles ---------- */
+:root {
+  --main-color: #cbfe1c;
+  --text-primary-color: #f1f1f1;
+  --text-secondary-color: #99a1af;
+  --text-third-color: #d1d5dc;
+  --bg-primary-color: #0b0e13;
+  --bg-secondary-color: #0e141f;
+  --transition-time: 0.3s;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family:
+    ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+}
+img {
+  width: 100%;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ---------- Navbar Style ---------- */
+nav {
+  background-color: #fff !important;
+}
+nav .navbar-toggler {
+  border: 0;
+  padding: 0 !important;
+  transition: color var(--transition-time);
+}
+nav .navbar-toggler:hover {
+  color: #f54a00;
+}
+nav .navbar-toggler:focus {
+  box-shadow: none;
+}
+nav .logo .icon {
+  width: 48px;
+  height: 48px;
+  box-shadow:
+    0 10px 15px -3px #0000001a,
+    0 4px 6px -4px #0000001a;
+  background: linear-gradient(to bottom right, #ff6900, #fb2c36);
+}
+nav .logo h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #101828;
+}
+nav .logo span {
+  font-size: 12px;
+  color: #6a7282;
+}
+nav .navbar-collapse {
+  border-top: 1px solid #ffedd4;
+}
+nav .navbar-collapse ul {
+  gap: 1rem;
+}
+nav .navbar-collapse ul img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid #ffb86a;
+  cursor: pointer;
+}
+nav .navbar-collapse ul li i {
+}
+nav .navbar-collapse ul li {
+  font-size: 16px;
+  color: #4a5565;
+  cursor: pointer;
+  transition: color var(--transition-time);
+}
+nav .navbar-collapse ul li:hover {
+  color: #f54a00;
+}
+
+/* ---------- Main Style ---------- */
+main {
+  background: linear-gradient(
+    to bottom right in oklab,
+    #fffbeb 0%,
+    #fefce8 100%
+  );
+  min-height: 100vh;
+}
+main .img-content {
+  height: 400px;
+}
+main .img-content img {
+  height: 100%;
+  object-fit: cover;
+}
+main .img-content .rate {
+  font-size: 14px;
+}
+main .img-content .rate span {
+  font-size: 12px;
+}
+main .img-content .info {
+  width: 90%;
+}
+main .img-content .info i {
+  font-size: 18px;
+}
+main .img-content .info span {
+  font-size: 12px;
+}
+main .img-content .info p {
+  font-size: 14px;
+}
+main .info-content {
+  scrollbar-width: thin;
+  scrollbar-color: #fe886a4d transparent;
+}
+main .info-content .heading h1 {
+  font-size: 24px;
+}
+main .info-content .heading {
+  font-size: 14px;
+}
+main .info-content .icon {
+  width: 46px;
+  height: 46px;
+  color: #f54a00;
+  background-color: #ffedd4;
+  cursor: pointer;
+  transition: all var(--transition-time);
+}
+main .info-content .icon:hover {
+  background-color: #ffd7a8;
+}
+main .info-content .warning h6 {
+  color: #9f0712;
+  font-size: 14px;
+}
+main .info-content .warning p {
+  font-size: 12px;
+}
+
+main .info-content .nav-pills {
+  justify-content: space-between;
+  padding: 0 1rem 1rem;
+  border-bottom: 1px solid #ebe6e7;
+}
+main .info-content .nav-pills .nav-link {
+  font-size: 12px;
+  color: #6a7282;
+  font-weight: 500;
+  border-radius: 0 !important;
+  transition: all var(--transition-time);
+}
+main .info-content .nav-pills .nav-link:hover {
+  color: #000;
+}
+main .info-content .nav-pills .nav-link.active {
+  color: #f54a00;
+  background-color: transparent !important;
+  border-bottom: 2px solid #f54a00;
+}
+main .info-content .tab-pane .content {
+  height: 350px;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #fe886a4d transparent;
+}
+main .info-content #pills-ingredients .content ul {
+  background: linear-gradient(
+    to bottom right in oklab,
+    #fffbeb 0%,
+    #fefce8 100%
+  );
+}
+main .info-content #pills-ingredients .content li,
+main .info-content #pills-instructions .content li {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+main .info-content #pills-ingredients .content li:last-of-type,
+main .info-content #pills-instructions .content li:last-of-type {
+  margin-bottom: 0;
+}
+main .info-content #pills-ingredients .content span {
+  width: 24px;
+  height: 24px;
+  font-weight: 500;
+  color: #fff;
+  background-color: #ff6900;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main .info-content #pills-ingredients .content p,
+main .info-content #pills-instructions .content p {
+  color: #364153;
+}
+main .info-content #pills-instructions .content span {
+  min-width: 48px;
+  height: 48px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #ff6900;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main .info-content #pills-nutrition .content .inner {
+  background-color: #fbf9fa;
+}
+main .info-content #pills-nutrition .content .inner div i {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+main .info-content #pills-nutrition .content .inner div span {
+  color: #364153;
+  font-size: 12px;
+}
+main .info-content #pills-nutrition .content .inner > span {
+  color: #101828;
+  font-size: 16px;
+  font-weight: 700;
+}
+main .info-content #pills-nutrition .content .cal-card i {
+  color: #f54a00;
+  background-color: #ffedd4;
+}
+main .info-content #pills-nutrition .content .protein-card i {
+  color: #155dfc;
+  background-color: #dbeafe;
+}
+main .info-content #pills-nutrition .content .carb-card i {
+  color: #d08700;
+  background-color: #fef9c2;
+}
+main .info-content #pills-nutrition .content .fat-card i {
+  color: #e7000b;
+  background-color: #ffe2e2;
+}
+main .info-content #pills-nutrition .content .fiber-card i {
+  color: #00a63e;
+  background-color: #dcfce7;
+}
+main .info-content #pills-nutrition .content .sodium-card i {
+  color: #e60076;
+  background-color: #fce7f3;
+}
+main .info-content #pills-cheftip .content .tip-card {
+  background-color: #fffbeb;
+  border-left: 4px solid #ffb900;
+}
+main .info-content #pills-cheftip .content .tip-card i {
+  color: #e17100;
+  font-size: 18px;
+  margin-block: 10px;
+}
+main .info-content #pills-cheftip .content .tip-card span {
+  color: #364153;
+}
+main .info-content .recipe-btn button {
+  padding: 8px 16px;
+  font-size: 14px;
+  background: linear-gradient(to right in oklab, #ff6900 0%, #fb2c36 100%);
+  color: #fff;
+  border: 0 !important;
+  transition: all var(--transition-time);
+  border-radius: 12px !important;
+}
+main .info-content .recipe-btn button:hover {
+  background: linear-gradient(to right in oklab, #f54a00 0%, #e7000b 100%);
+  transform: scale(1.05);
+}

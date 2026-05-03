@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- Main Style -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Media Style -->
+    <link rel="stylesheet" href="css/media.css" />
+    <title>What's For Dinner</title>
+  </head>
+  <body>
+    <!-- Start Header -->
+    <nav class="navbar p-3 navbar-expand-lg shadow-sm">
+      <div class="container-fluid">
+        <div class="logo d-flex align-items-center gap-3">
+          <div
+            class="icon text-white fs-5 rounded-circle d-flex justify-content-center align-items-center"
+          >
+            <i class="fa-solid fa-utensils"></i>
+          </div>
+          <div>
+            <h2 class="m-0">What's For Dinner</h2>
+            <span>Your daily meal inspiration</span>
+          </div>
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <!-- <span class="navbar-toggler-icon"></span> -->
+          <i class="fa-solid fa-bars fs-3"></i>
+        </button>
+        <div
+          class="collapse navbar-collapse mt-4 py-4 mt-lg-0 py-lg-0"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <i class="me-1 fa-solid fa-bookmark"></i>
+              <span>Saved Recipes</span>
+            </li>
+            <li class="nav-item">
+              <i class="me-1 fa-solid fa-clock-rotate-left"></i>
+              <span>Recent</span>
+            </li>
+            <li class="nav-item">
+              <i class="me-1 fa-solid fa-gear"></i>
+              <span>Settings</span>
+            </li>
+            <li class="nav-item">
+              <img
+                class="me-1"
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-4.jpg"
+                alt="User Image"
+              />
+              <span>Profile</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- End Header -->
+
+    <main class="py-5 px-3">
+      <section>
+        <div id="section-content" class="container-fluid"></div>
+      </section>
+    </main>
+
+    <!-- Bootstrap Js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- Main Js -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
